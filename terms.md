@@ -7,7 +7,7 @@ permalink: /terms/
 
 _Last updated: 28 November 2026_
 
-These terms are an agreement between you and **Calmscape** ("we", "us") about your use of the Calmscape app ("Calmscape" or "the app"). By downloading or using Calmscape you agree to them. If you don't agree, please don't use the app.
+These terms are an agreement between you and **AJ Labs**, the Sweden-based studio that makes Calmscape ("we", "us"), about your use of the Calmscape app ("Calmscape" or "the app"). By downloading or using Calmscape you agree to them. If you don't agree, please don't use the app.
 
 These terms work alongside Apple's **Licensed Application End User License Agreement** (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). If the two conflict, these terms apply to the extent the law allows.
 
@@ -92,5 +92,5 @@ We may update these terms from time to time. We'll change the date at the top, a
 
 ## 16. Contact
 
-**Calmscape**
+**AJ Labs** (makers of Calmscape), Sweden
 **build@ahmedjaama.com**

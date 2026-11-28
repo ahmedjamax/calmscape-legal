@@ -15,7 +15,7 @@ Calmscape is a calm-technology app that helps you spend less time on distracting
 
 ## 1. Who we are
 
-Calmscape is published by **Calmscape** ("we", "us"). For any privacy question, contact us at **build@ahmedjaama.com**.
+**Calmscape** is an iPhone app for calmer phone habits: gentle app shields, focus sessions with scenes, sounds and music, and a quiet look at how you spend your time. It is made and owned by **AJ Labs**, an independent studio based in **Sweden** ("AJ Labs", "we", "us"). AJ Labs is responsible for your information under this policy. How to reach us is at the end of this page.
 
 ## 2. Information the app uses, and where it stays
 
@@ -99,5 +99,5 @@ If we change how Calmscape handles information, we'll update this page and the d
 
 ## 10. Contact
 
-**Calmscape**
+**AJ Labs** (makers of Calmscape), Sweden
 **build@ahmedjaama.com**
