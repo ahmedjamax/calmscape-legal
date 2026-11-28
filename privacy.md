@@ -15,7 +15,7 @@ Calmscape is a calm-technology app that helps you spend less time on distracting
 
 ## 1. Who we are
 
-Calmscape is published by **[Your name or company name]** ("we", "us"). For any privacy question, contact us at **[contact email]**.
+Calmscape is published by **Calmscape** ("we", "us"). For any privacy question, contact us at **build@ahmedjaama.com**.
 
 ## 2. Information the app uses, and where it stays
 
@@ -81,7 +81,7 @@ You can at any time:
 - stop using Sign in with Apple for Calmscape (iOS Settings › [your name] › Sign in with Apple);
 - turn off Screen Time access or notifications in iOS Settings.
 
-Depending on where you live (for example under the GDPR in the EU/UK, or the CCPA/CPRA in California), you may have rights to access, correct, delete or move your personal information, and to object to or restrict its use. Because we do not hold your data on our own systems, most of these rights can be exercised directly in the app or in your Apple settings. For anything else, email **[contact email]** and we'll reply within 30 days. You may also complain to your local data protection authority.
+Depending on where you live (for example under the GDPR in the EU/UK, or the CCPA/CPRA in California), you may have rights to access, correct, delete or move your personal information, and to object to or restrict its use. Because we do not hold your data on our own systems, most of these rights can be exercised directly in the app or in your Apple settings. For anything else, email **build@ahmedjaama.com** and we'll reply within 30 days. You may also complain to your local data protection authority; in Sweden this is the Swedish Authority for Privacy Protection (IMY, imy.se).
 
 **Legal basis (EU/UK):** we use information to provide the app you asked for (contract), and for features you turn on, such as sign-in and Screen Time, with your consent, which you can withdraw at any time.
 
@@ -99,6 +99,5 @@ If we change how Calmscape handles information, we'll update this page and the d
 
 ## 10. Contact
 
-**[Your name or company name]**
-**[contact email]**
-**[postal address, required for some regions]**
+**Calmscape**
+**build@ahmedjaama.com**

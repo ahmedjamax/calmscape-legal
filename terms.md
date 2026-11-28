@@ -7,7 +7,7 @@ permalink: /terms/
 
 _Last updated: 28 November 2026_
 
-These terms are an agreement between you and **[Your name or company name]** ("we", "us") about your use of the Calmscape app ("Calmscape" or "the app"). By downloading or using Calmscape you agree to them. If you don't agree, please don't use the app.
+These terms are an agreement between you and **Calmscape** ("we", "us") about your use of the Calmscape app ("Calmscape" or "the app"). By downloading or using Calmscape you agree to them. If you don't agree, please don't use the app.
 
 These terms work alongside Apple's **Licensed Application End User License Agreement** (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/). If the two conflict, these terms apply to the extent the law allows.
 
@@ -84,7 +84,7 @@ These terms are between you and us, not Apple. Apple is not responsible for the 
 
 ## 14. Governing law
 
-These terms are governed by the laws of **[your country/state]**, without regard to conflict-of-law rules. If you're a consumer, you also keep the protections of the law where you live, and you may bring claims in your local courts.
+These terms are governed by the laws of **Sweden**, without regard to conflict-of-law rules. If you're a consumer, you also keep the protections of the law where you live, and you may bring claims in your local courts.
 
 ## 15. Changes to these terms
 
@@ -92,6 +92,5 @@ We may update these terms from time to time. We'll change the date at the top, a
 
 ## 16. Contact
 
-**[Your name or company name]**
-**[contact email]**
-**[postal address]**
+**Calmscape**
+**build@ahmedjaama.com**
